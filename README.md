@@ -6,7 +6,7 @@ A static website in plain HTML5, CSS3 and vanilla JavaScript. No build step, no 
 ```
 index.html  about.html  addresses.html  constitution.html  leadership.html
 membership.html  members.html  programmes.html  news-events.html
-conference-2023.html  resources.html  contact.html  404.html
+conference-2023.html  resources.html  njap-vol-27.html  contact.html  404.html
 css/style.css          design tokens, layout, components (one file, sectioned)
 js/nav.js              mobile menu, dropdowns, header state
 js/ui.js               scroll reveal, back-to-top, in-page contents, tabs
@@ -30,3 +30,8 @@ The header and footer are repeated in each HTML file; when changing navigation, 
 - **Dues column** on the member register: edit `data/dues.js`. Key = number on the register, value = latest year paid, e.g. `"12": 2026`. Empty = dash for everyone.
 - **Conference photos**: upload images to `assets/img/gallery/2023/` or `/2025/`, then list them in `data/gallery.js`. Sections stay hidden until photos are listed.
 - **Limits of a static site**: payments are not verified and certificates are not generated automatically. The forms open a prepared Gmail message; the Secretariat confirms payment, updates `data/dues.js` and issues certificates. Automating this needs a payment gateway (e.g. Paystack or Flutterwave) and a small backend or form service (`data-endpoint` is supported in `js/forms.js`).
+
+## Journal issues
+
+- **NJAP Vol. 27 No. 2 (November 2026)**: PDF in `assets/docs/`, contents page `njap-vol-27.html`, listed under Publications on `resources.html` and in News on `news-events.html`.
+- To add another issue: copy the PDF into `assets/docs/`, duplicate `njap-vol-27.html` and update its title, contents table and PDF path (`#page=N` links use the PDF page, i.e. printed page + the number of front-matter pages), then add an entry to `resources.html`, `news-events.html` and `sitemap.xml`.
